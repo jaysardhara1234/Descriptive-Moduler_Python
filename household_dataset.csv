@@ -1,0 +1,201 @@
+Household_ID,Age of household head,Household Income,Education Level,Family size,owns house (Yes / No),Urban or Rural
+HH001,36,70983,Higher Secondary,3,No,Rural
+HH002,69,47255,Secondary,2,No,Urban
+HH003,59,68305,Higher Secondary,2,Yes,Rural
+HH004,47,83615,Higher Secondary,1,Yes,Urban
+HH005,46,61596,Higher Secondary,1,Yes,Urban
+HH006,52,85497,Higher Secondary,3,Yes,Urban
+HH007,28,52025,Graduate,5,Yes,Urban
+HH008,65,64912,Primary,4,No,Urban
+HH009,55,57629,Secondary,2,Yes,Urban
+HH010,38,74841,Graduate,1,No,Rural
+HH011,36,71844,Higher Secondary,6,No,Rural
+HH012,34,64464,Secondary,4,Yes,Rural
+HH013,23,69037,Secondary,5,No,Rural
+HH014,45,60568,Higher Secondary,4,Yes,Urban
+HH015,60,74817,No Formal Education,5,Yes,Rural
+HH016,46,61991,Primary,5,Yes,Rural
+HH017,58,33341,Graduate,1,Yes,Urban
+HH018,72,50745,Graduate,4,Yes,Urban
+HH019,37,35573,Higher Secondary,2,Yes,Rural
+HH020,45,71969,Secondary,4,Yes,Urban
+HH021,31,47912,Graduate,5,No,Rural
+HH022,43,39812,Higher Secondary,3,No,Rural
+HH023,40,10901,Graduate,4,No,Rural
+HH024,46,51622,Postgraduate,4,Yes,Urban
+HH025,53,45842,Secondary,5,No,Urban
+HH026,41,51166,Postgraduate,5,Yes,Urban
+HH027,48,72132,Secondary,6,Yes,Rural
+HH028,38,51149,Primary,4,No,Urban
+HH029,36,44749,Graduate,4,Yes,Urban
+HH030,60,58112,No Formal Education,2,Yes,Urban
+HH031,41,87525,No Formal Education,3,No,Urban
+HH032,31,70065,Graduate,3,Yes,Rural
+HH033,30,41084,Secondary,2,No,Urban
+HH034,40,47788,Higher Secondary,4,Yes,Rural
+HH035,44,70154,Secondary,3,No,Rural
+HH036,41,74674,Primary,2,Yes,Urban
+HH037,38,52300,Graduate,5,Yes,Urban
+HH038,47,70769,Primary,4,Yes,Urban
+HH039,39,88896,Secondary,5,Yes,Urban
+HH040,38,68329,Secondary,3,No,Rural
+HH041,53,89241,Primary,4,No,Rural
+HH042,39,73188,Graduate,4,Yes,Urban
+HH043,31,69744,Primary,6,Yes,Rural
+HH044,25,71409,Higher Secondary,4,Yes,Urban
+HH045,45,68815,Secondary,7,No,Rural
+HH046,43,102425,Primary,8,Yes,Urban
+HH047,46,108281,Secondary,6,Yes,Urban
+HH048,43,38416,Primary,6,Yes,Rural
+HH049,54,39271,Higher Secondary,4,Yes,Urban
+HH050,34,46688,No Formal Education,4,Yes,Urban
+HH051,33,34514,Postgraduate,3,Yes,Urban
+HH052,32,48286,Higher Secondary,5,Yes,Urban
+HH053,51,53049,No Formal Education,5,Yes,Rural
+HH054,46,89178,Secondary,4,Yes,Urban
+HH055,31,54588,Secondary,4,No,Urban
+HH056,53,52185,Secondary,3,Yes,Urban
+HH057,39,97072,Higher Secondary,1,Yes,Urban
+HH058,52,54222,Primary,4,No,Rural
+HH059,33,24496,Primary,7,Yes,Rural
+HH060,21,69581,Higher Secondary,6,No,Urban
+HH061,31,76452,Secondary,4,No,Urban
+HH062,36,70828,Higher Secondary,6,Yes,Rural
+HH063,45,80490,Secondary,6,No,Rural
+HH064,59,81078,Postgraduate,3,Yes,Urban
+HH065,46,76176,Higher Secondary,2,Yes,Rural
+HH066,54,54100,Higher Secondary,5,Yes,Rural
+HH067,50,45837,Secondary,4,No,Rural
+HH068,32,70478,Graduate,5,Yes,Urban
+HH069,65,74972,Higher Secondary,4,Yes,Urban
+HH070,33,51579,Graduate,4,No,Rural
+HH071,41,45614,Postgraduate,4,No,Rural
+HH072,60,57420,Secondary,3,Yes,Rural
+HH073,48,69155,Secondary,4,Yes,Rural
+HH074,31,25089,Secondary,3,No,Urban
+HH075,39,59761,Secondary,3,Yes,Rural
+HH076,48,54421,Higher Secondary,3,Yes,Rural
+HH077,50,43155,Secondary,4,Yes,Rural
+HH078,62,79804,Primary,2,No,Urban
+HH079,57,64574,Secondary,5,No,Rural
+HH080,44,43465,Higher Secondary,5,Yes,Rural
+HH081,52,77235,Higher Secondary,4,Yes,Urban
+HH082,39,51704,Graduate,3,No,Rural
+HH083,37,57206,Primary,6,Yes,Urban
+HH084,33,39026,Secondary,4,Yes,Rural
+HH085,44,39990,Graduate,6,Yes,Rural
+HH086,71,80090,Higher Secondary,3,No,Urban
+HH087,39,66362,Secondary,4,Yes,Urban
+HH088,52,73105,Graduate,4,Yes,Urban
+HH089,54,29387,Secondary,5,Yes,Urban
+HH090,28,40633,Secondary,4,Yes,Urban
+HH091,56,45649,Higher Secondary,7,Yes,Rural
+HH092,30,80090,Secondary,4,No,Urban
+HH093,41,79663,Primary,6,Yes,Rural
+HH094,45,61366,Higher Secondary,5,No,Urban
+HH095,55,68331,Graduate,3,No,Rural
+HH096,27,68037,Primary,2,Yes,Urban
+HH097,31,80046,Graduate,5,No,Rural
+HH098,51,78443,No Formal Education,3,Yes,Rural
+HH099,27,44094,Primary,3,Yes,Urban
+HH100,51,108464,Primary,3,No,Urban
+HH101,47,53334,Higher Secondary,5,Yes,Rural
+HH102,51,60460,Secondary,4,Yes,Urban
+HH103,32,81424,Secondary,3,No,Rural
+HH104,43,66376,Secondary,6,Yes,Urban
+HH105,36,72903,Graduate,3,Yes,Rural
+HH106,45,67049,Secondary,5,Yes,Rural
+HH107,47,50158,Graduate,5,Yes,Rural
+HH108,60,87866,Graduate,5,Yes,Urban
+HH109,55,33476,Secondary,3,Yes,Urban
+HH110,50,22358,Higher Secondary,3,No,Urban
+HH111,55,52520,Primary,3,No,Urban
+HH112,58,79083,Secondary,4,Yes,Rural
+HH113,47,82877,Higher Secondary,5,No,Urban
+HH114,38,100395,Secondary,3,Yes,Urban
+HH115,43,46937,Postgraduate,4,Yes,Rural
+HH116,47,56097,Primary,7,Yes,Rural
+HH117,41,31845,Primary,4,No,Urban
+HH118,63,74456,Secondary,7,Yes,Urban
+HH119,66,87934,Secondary,5,Yes,Urban
+HH120,35,65939,Secondary,5,Yes,Rural
+HH121,21,49669,Secondary,3,No,Urban
+HH122,52,54596,Higher Secondary,1,No,Rural
+HH123,35,69931,Graduate,5,Yes,Rural
+HH124,43,25909,Graduate,3,Yes,Rural
+HH125,68,78347,Secondary,5,Yes,Rural
+HH126,21,57837,Primary,4,Yes,Rural
+HH127,47,102442,Graduate,2,Yes,Urban
+HH128,39,63408,Primary,1,Yes,Urban
+HH129,53,52941,Postgraduate,3,No,Rural
+HH130,30,67953,Primary,1,Yes,Rural
+HH131,39,80542,Higher Secondary,4,Yes,Urban
+HH132,44,58835,Secondary,4,Yes,Rural
+HH133,39,78114,Secondary,2,Yes,Urban
+HH134,48,57688,Postgraduate,6,No,Rural
+HH135,47,54051,Higher Secondary,5,Yes,Rural
+HH136,52,19288,Higher Secondary,3,Yes,Urban
+HH137,52,48159,Graduate,5,No,Urban
+HH138,40,82920,Higher Secondary,7,Yes,Rural
+HH139,47,56161,Graduate,7,Yes,Urban
+HH140,36,47238,Postgraduate,4,Yes,Rural
+HH141,67,59258,Secondary,4,Yes,Rural
+HH142,42,52137,Secondary,3,Yes,Rural
+HH143,31,67443,Higher Secondary,1,No,Urban
+HH144,52,43386,Secondary,4,Yes,Urban
+HH145,43,64111,Primary,7,Yes,Rural
+HH146,55,97356,Primary,4,Yes,Urban
+HH147,33,94347,Postgraduate,1,No,Rural
+HH148,49,46807,Primary,5,No,Rural
+HH149,60,40724,Secondary,3,Yes,Rural
+HH150,28,44094,Primary,7,Yes,Rural
+HH151,51,41009,Graduate,5,Yes,Urban
+HH152,39,77380,No Formal Education,5,No,Rural
+HH153,30,111883,Higher Secondary,7,Yes,Rural
+HH154,68,34844,Primary,4,Yes,Rural
+HH155,49,67088,Higher Secondary,3,Yes,Rural
+HH156,56,74524,Secondary,2,No,Urban
+HH157,51,68277,Primary,7,No,Urban
+HH158,54,38070,Graduate,4,Yes,Urban
+HH159,55,45693,Graduate,3,Yes,Rural
+HH160,57,51478,Primary,6,No,Urban
+HH161,46,34270,Secondary,3,No,Rural
+HH162,42,40785,Secondary,5,Yes,Rural
+HH163,53,99121,Higher Secondary,3,Yes,Rural
+HH164,59,62759,Primary,6,No,Urban
+HH165,42,67546,Graduate,6,Yes,Urban
+HH166,46,79458,Primary,2,Yes,Rural
+HH167,38,53630,Higher Secondary,2,No,Urban
+HH168,57,43660,Secondary,4,Yes,Urban
+HH169,35,39918,Secondary,5,Yes,Rural
+HH170,21,80228,Higher Secondary,4,Yes,Rural
+HH171,41,135722,Graduate,4,Yes,Urban
+HH172,73,24118,Secondary,3,No,Urban
+HH173,50,60826,Higher Secondary,5,Yes,Rural
+HH174,45,95416,Graduate,5,Yes,Urban
+HH175,44,84589,Secondary,5,Yes,Rural
+HH176,29,17458,Graduate,3,Yes,Rural
+HH177,51,97456,Postgraduate,2,Yes,Rural
+HH178,53,82353,Primary,4,Yes,Urban
+HH179,48,44509,Secondary,3,No,Urban
+HH180,40,32528,Higher Secondary,3,Yes,Urban
+HH181,43,68173,Secondary,2,Yes,Urban
+HH182,71,73171,Higher Secondary,3,No,Urban
+HH183,55,81536,Higher Secondary,4,Yes,Urban
+HH184,53,77770,Secondary,6,No,Urban
+HH185,50,36012,Secondary,5,Yes,Urban
+HH186,74,72635,Secondary,2,No,Urban
+HH187,52,54768,Secondary,3,Yes,Urban
+HH188,29,90789,Postgraduate,5,Yes,Rural
+HH189,49,99421,Secondary,2,Yes,Rural
+HH190,40,74313,No Formal Education,2,Yes,Rural
+HH191,47,84746,Secondary,3,Yes,Urban
+HH192,45,28756,Secondary,4,Yes,Urban
+HH193,58,101447,Secondary,4,Yes,Rural
+HH194,47,94580,Higher Secondary,4,Yes,Rural
+HH195,51,60519,Secondary,5,Yes,Rural
+HH196,63,61151,Secondary,5,Yes,Urban
+HH197,31,66411,Secondary,4,Yes,Rural
+HH198,51,62803,Postgraduate,4,Yes,Rural
+HH199,51,91067,Secondary,4,Yes,Urban
+HH200,28,85092,Secondary,3,No,Rural
